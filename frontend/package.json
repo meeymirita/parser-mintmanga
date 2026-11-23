@@ -1,0 +1,24 @@
+{
+  "name": "mintmanga-vue-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c blue,green \"node scripts/backend.mjs\" \"vite --host 127.0.0.1 --port 5173 --open http://localhost:5173\"",
+    "kill:yandex": "node scripts/stop-yandex-cdp.mjs",
+    "dev:web": "vite --host 127.0.0.1 --port 5173 --open http://localhost:5173",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "concurrently": "^10.0.7",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^6.0.3",
+    "vite": "^5.4.14",
+    "vue-tsc": "^3.3.14"
+  }
+}

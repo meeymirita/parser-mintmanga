@@ -1,0 +1,10 @@
+{
+  "name": "mangadesk-local-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "kill:yandex": "npm --prefix frontend run kill:yandex",
+    "build": "npm --prefix frontend run build"
+  }
+}

@@ -1,0 +1,8 @@
+.venv/
+.idea/
+.DS_Store
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/dist/
+frontend.log
