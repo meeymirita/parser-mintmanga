@@ -15,11 +15,11 @@ MangaDesk — локальный сайт для поиска глав MintManga
 ## Быстрый старт
 
 1. Установи Node.js 18+, Python 3.9+ и Яндекс Браузер.
-2. Один раз установи зависимости по странице [[Установка]].
+2. Один раз установи зависимости по странице [Установка](Installation).
 3. Запускай из папки проекта командой `npm run dev`.
 4. Открой [http://localhost:5173](http://localhost:5173), вставь MintManga-ссылку и нажми «Найти главы».
 
-Полное руководство находится в [README](https://github.com/meeymirita/parser-mintmanga#readme).
+Полное руководство находится в [README](https://github.com/meeymirita/parser-mintmanga#readme). Ответы на частые вопросы — в разделе [FAQ](FAQ).
 
 ## Технологии
 

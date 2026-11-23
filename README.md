@@ -2,7 +2,7 @@
 
 Локальное веб-приложение для каталога глав MintManga и скачивания доступных глав в ZIP/CBZ. Vue 3 + TypeScript + Pinia · FastAPI + Playwright · macOS / Apple Silicon.
 
-[Подробная инструкция на русском](README_RU.md)
+[Подробная инструкция на русском](README_RU.md) · [Wiki проекта](https://github.com/meeymirita/parser-mintmanga/wiki)
 
 ---
 
