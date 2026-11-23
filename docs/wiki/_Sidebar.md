@@ -1,0 +1,5 @@
+* [Главная](Home)
+* [Установка](Installation)
+* [Использование](Usage)
+* [Решение проблем](Troubleshooting)
+* [Приватность и поддержка](Privacy-and-Scope)
