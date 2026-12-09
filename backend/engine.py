@@ -178,16 +178,29 @@ def find_yandex_executable() -> Path:
     candidates = [
         Path("/Applications/Yandex.app/Contents/MacOS/Yandex"),
         Path.home() / "Applications/Yandex.app/Contents/MacOS/Yandex",
+        Path("/opt/yandex/browser/yandex-browser"),
+        Path("/usr/bin/yandex-browser"),
     ]
     for candidate in candidates:
         if candidate.is_file():
-            return candidate
+            return candidate.resolve()
+
+    # Linux packages usually expose the browser through PATH, often as a
+    # symlink to /opt/yandex/browser/yandex-browser.
+    for command in ("yandex-browser", "yandex"):
+        executable = shutil.which(command)
+        if executable:
+            candidate = Path(executable).resolve()
+            if candidate.is_file():
+                return candidate
+
     mdfind = shutil.which("mdfind")
     if mdfind:
         try:
             result = subprocess.run([mdfind, "kMDItemFSName == 'Yandex.app'"], capture_output=True, text=True, timeout=10)
             for app_path in result.stdout.splitlines():
-                candidate = Path(app_path) / "Contents/MacOS/Yandex"
+                app_bundle = Path(app_path).expanduser().resolve()
+                candidate = app_bundle / "Contents" / "MacOS" / "Yandex"
                 if candidate.is_file():
                     return candidate
         except Exception:
